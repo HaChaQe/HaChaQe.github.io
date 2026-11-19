@@ -1,0 +1,4 @@
+# AdMob yayıncı kimliğini (AdMob > Ayarlar > Hesap bilgileri, "pub-" ile
+# başlar) aşağıya yaz ve bu dosyayı Play Console'da girdiğin geliştirici web
+# sitesinin KÖK dizinine koy (ör. https://ornek.github.io/app-ads.txt).
+google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
